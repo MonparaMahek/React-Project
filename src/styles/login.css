@@ -1,0 +1,40 @@
+.loginsection{
+    margin-top: 100px;
+    padding: 50px 40px;
+}
+.loginformsection {
+    margin-top: 100px;
+    padding: 50px 40px;
+    border-radius: 30px;
+    box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.3);
+}
+
+.loginform {
+    display: flex;
+    flex-direction: column;
+}
+
+.loginform h1 {
+    margin-bottom: 20px;
+}
+
+.loginform label {
+    margin-top: 10px;
+}
+
+.loginform button {
+    margin-top: 20px;
+    background: #000;
+    color: #fff;
+    padding: 10px 15px;
+    border: 0;
+    outline: 0;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.error-message{
+    color: red;
+    font-size: 15px;
+}
+

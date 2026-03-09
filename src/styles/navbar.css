@@ -1,0 +1,31 @@
+
+.navbar{
+  width: 80vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  margin: 10px;
+  border-radius: 50px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+}
+.navbar ul {
+  width: 70%;
+  padding: 10px 20px;
+}
+.navbar ul li{
+  display: inline-block;
+  padding: 5px 10px;
+  font-size: 20px;
+  color: black;
+}
+
+.navbar button{
+  background: #000;
+  color: #fff;
+  padding: 12px 25px;
+  border: 0;
+  outline: 0;
+  border-radius: 30px;
+  cursor: pointer;
+}
